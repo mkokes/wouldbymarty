@@ -31,6 +31,28 @@ export const WORKSHOP_TOOLS: WorkshopTool[] = [
     url: 'https://segmentor.wouldbymarty.com/',
     repoUrl: 'https://github.com/mkokes/segmentor',
   },
+  {
+    id: 'fretamaton',
+    name: 'Fretomaton',
+    category: 'Luthier template builder',
+    status: 'Web App · PWA',
+    summary:
+      'Generate 1:1 printable fretboard layout templates and bridge compensation specs for guitars, basses, and ukuleles—with custom scale lengths, string spacing, and print calibration.',
+    features: ['1:1 print templates', 'Bridge compensation', 'Gauge presets', 'Inches & mm'],
+    url: 'https://fretamaton.wouldbymarty.com/',
+    repoUrl: 'https://github.com/mkokes/Fretomaton',
+  },
+  {
+    id: 'hexcalculator',
+    name: 'HexCalc',
+    category: 'Tabletop layout planner',
+    status: 'Web App · PWA',
+    summary:
+      'Plan hexagonal wood tabletop patterns and epoxy pour volumes—with live SVG pattern diagrams, exact tile counts, waste estimates, and metric or imperial units.',
+    features: ['Hex pattern diagram', 'Epoxy volume calc', 'Tile & board counts', 'Imperial & metric'],
+    url: 'https://hexcalculator.wouldbymarty.com/',
+    repoUrl: 'https://github.com/mkokes/hexcalculator',
+  },
 ];
 
 export const ABOUT_HEADING = 'About the maker';
